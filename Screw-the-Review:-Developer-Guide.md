@@ -15,7 +15,7 @@ To obtain the source code for this repository:
 &nbsp; 
 
 ## Repository Structure
-This section provides more details about each component of the server repository. For more information about the client repository, please visit the developer guide located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide>   
+This section provides more details about each component of the server repository. For more information about the client repository, please visit the developer guide located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide>.   
   - **.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
   - **__tests__:** This directly contains all of the testing files for this application written with the Jest testing framework.  
   - **src:** This directory contains the main code for the server. The file `app.js` contains the main logic for the server endpoint that is used by the client code. 
