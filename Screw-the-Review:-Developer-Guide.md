@@ -15,6 +15,14 @@ To obtain the source code for this repository:
 &nbsp; 
 
 ## Repository Structure
+This section provides more details about each component of the server repository. For more information about the client repository, please visit the developer guide located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide>   
+  - **.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
+  - **__tests__:** This directly contains all of the testing files for this application written with the Jest testing framework.  
+  - **src:** This directory contains the main code for the server. The file `app.js` contains the main logic for the server endpoint that is used by the client code. 
+  - **.env:** This file is a template indicating where a developer can add their own Yelp Fusion API key for development. 
+  - **.eslintrc.json:** This file configures the Eslint linter to enforce the [Airbnb JavaScript Style Guide]((https://github.com/airbnb/javascript))
+  - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the server is deployed without manual installation scripts. 
+  - **yarn.lock:** This file is auto-generated as dependencies are added and should not be edited.
 
 &nbsp; 
 
