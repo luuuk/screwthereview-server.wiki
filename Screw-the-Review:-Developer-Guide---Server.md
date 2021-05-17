@@ -27,14 +27,88 @@ This section provides more details about each component of the server repository
 &nbsp; 
 
 ## Building & Running the Software
+This section will walk through two options for interacting with the server endpoint:
+
+&nbsp; 
+
+### Option 1: API Call
+This option is best for those wanting to understand data returned by the server without setting up a local development environment. You will want to use the second option if you'd like to contribute to the code base. To use this option, make an API call to the endpoint on Heroku located at <hidden-mesa-04199.herokuapp.com>. The parameters for this API Call are:
+
+&nbsp;  
+
+**Name** | **Type** | **Status**
+------------ | ------------------------|------------
+location | String | Required
+categories | String[]| Optional   
+radius | String (X mi) | Optional
+keywords | String | Optional
+price | int (1 - 4) | Optional
+
+&nbsp; 
+
+For this option, we recommend using Postman to make and explore the data returned by the API call. For more information on using Postman, please visit <https://www.postman.com/>.
+
+&nbsp; 
+
+### Option 2: Local Development
+If you would like to spin up the server locally, you can follow the steps below. This is the best option for developers interested in contributing to the code base, or for those that would like to explore the code in-depth.
+
+&nbsp;
+
+#### Step 1: Heroku CLI: 
+To access the server locally, you will need to install the Heroku Command Line Interface (CLI). 
+- To install on Mac, use the command `brew tap heroku/brew && brew install heroku`. 
+- To install on Windows, visit the [Heroku CLI Page](https://devcenter.heroku.com/articles/heroku-cli), select the appropriate installer for your machine and follow the installation prompts. 
+
+&nbsp;
+
+#### Step 2: Yelp Fusion API Key
+You will also need to obtain a Yelp Fusion API key to develop locally. 
+- Navigate to <https://www.yelp.com/developers/documentation/v3> and select `Create App` from the menu on the left under `General`. You will be prompted to create an account or log in to your existing Yelp Account. 
+- Fill out the requested information about Screw the Review and submit the application.
+- On the left-hand side menu, you will now see the `Manage App` option. Select this and move down the page to the `Yelp Developer Beta Program`. You will need to follow the steps to enroll in the program.
+- At the top of the `Manage App` page, you will now see your Yelp Fusion API key. 
+- Open the .env file and replace `<YOU_API_KEY>` with your Yelp API key. Heroku will read this and use it for testing local requests on the server.  
+
+&nbsp; 
+
+#### Step 3: Local Development
+1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
+1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
+1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
+1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
+1. **View Local Changes:** To view your local changes, you can run `heroku local` to start a local development server. This job will start a server at `localhost:5000` which you can test using Postman, CURL, or Chrome Developer Tools.
+1. **Pull Requests:** To create a pull request for your branch, navigate to the repository at <https://github.com/luuuk/screwthereview-server> and visit the pull request tab. The pull request must have a descriptive title, detail changes to the code and include tests for the changes. The pull request will be reviewed by a repository maintainer. 
 
 &nbsp; 
 
 ## Testing the Software
+Yarn offers the ability to run Jest via the yarn command line interface. The most common commands to run tests are listed below:  
+- Run All Tests: `yarn test`
+- Run Specific Test: `yarn test __tests__/my-test.js`
+
+&nbsp;  
+
+There are many options that you can run these tests with. The most common include
+- `--debug`: prints debugging information about the Jest configuration.
+- `--collectCoverage`: Test coverage information should be collected and reported in the output.
+- `--help`: Shows help information about Jest and options
+- `--verbose`: Displays individual tests results in the test suite.
+
+&nbsp; 
+
+For a full list of options and their descriptions, visit <https://jestjs.io/docs/cli#running-from-the-command-line>.
 
 &nbsp; 
 
 ## Adding Tests
+Adding tests with the Jest Testing Framework is a very simple process. The `__tests__` folder is where all tests are located and `yarn test` is configured to run all files in this folder. 
+- To add a new class for testing, navigate to the `__tests__` folder and create a new `.js` file with the name of the component you will be adding tests for.
+- To add tests for an existing component, navigate to the `__tests__` folder and open the file for the component you would like to add tests for. You should follow the existing style in the file as you add new tests.
+
+&nbsp; 
+
+For more information on how to write tests with Jest, you can visit their documentation at <https://jestjs.io/docs/getting-started>.
 
 &nbsp; 
 
