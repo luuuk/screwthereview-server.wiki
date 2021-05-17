@@ -50,4 +50,3 @@ If you encounter a bug, you may create a [GitHub Issue](https://github.com/luuuk
 This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a [GitHub Issue](https://github.com/luuuk/screwthereview-server/issues). Click the green icon `New pull request` and set `compare:` to your branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The [pull request](https://github.com/luuuk/screwthereview-server/pulls) will be reviewed by a repository maintainer and changes may be requested if needed. 
 
 &nbsp; 
-
