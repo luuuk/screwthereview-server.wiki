@@ -3,7 +3,7 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 &nbsp;
 
 ## Client Repository
-**Screw the Review Client:**  Screw the Review has a client with repository code hosted at <https://github.com/mackenzieleach/screwthereview>. After completing this guide, you can follow the developer guide for the client code located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide> to set up a local development environment for that repository. 
+**Screw the Review Client:**  Screw the Review has a client with repository code hosted at <https://github.com/mackenzieleach/screwthereview>. After completing this guide, you can follow the developer guide for the client code located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide> to set up a local development environment for that repository if you'd like to contribute to the client code base.
 
 &nbsp;
 
