@@ -1,27 +1,27 @@
-Welcome to the Screw the Review Developer Guide! This guide is indented for developers that would like to contribute to the server code base for our application. This server deploys to Heroku at hidden-mesa-04199.herokuapp.com and has no frontend. This guide will show you two options for utilizing the server. For more information about Screw the Review, the client code and the Wiki pages for that repository, please visit the repository at <https://github.com/mackenzieleach/screwthereview>. 
+Welcome to the Screw the Review Developer Guide! This guide is intended for developers that would like to contribute to the server code base for our application. This server deploys to Heroku at hidden-mesa-04199.herokuapp.com and has no frontend - it is designed to be interacted with as an API. This guide will show you two options for utilizing the server. For more information about the Screw the Review app, client code, and the Wiki pages for the front-end, please visit the repository at <https://github.com/mackenzieleach/screwthereview>. 
 
 &nbsp;
 
 ## Client Repository
-**Screw the Review Client:**  Screw the Review has a client with repository code hosted at <https://github.com/mackenzieleach/screwthereview>. After completing this guide, you can follow the developer guide for the client code located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide> to set up a local development environment for that repository if you'd like to contribute to the client code base.
+**Screw the Review Client:**  Screw the Review has a client with repository code hosted at <https://github.com/mackenzieleach/screwthereview>. After completing this guide, you can follow the developer guide for the client code located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide> to set up a local development environment for that repository if you'd like to contribute to the client codebase.
 
 &nbsp;
 
 ## Source Code
 To obtain the source code for this repository:
 1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create an account. You will want to save your username and password as these will be needed later in cloning a repository. 
-1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/luuuk/screwthereview-server.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding. 
+1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/luuuk/screwthereview-server.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding.
 
 &nbsp; 
 
 ## Repository Structure
 This section provides more details about each component of the server repository. For more information about the client repository, please visit the developer guide located at <https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-Developer-Guide>.   
-  - **.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
+  - **.github/workflows**: This folder contains the YAML scripts that run GitHub Actions for this repository. 
   - **__tests__:** This directly contains all of the testing files for this application written with the Jest testing framework.  
-  - **src:** This directory contains the main code for the server. The file `app.js` contains the main logic for the server endpoint that is used by the client code. 
-  - **.env:** This file is a template indicating where a developer can add their own Yelp Fusion API key for development. 
+  - **src:** This directory contains the code for the server. The file `app.js` contains the main logic for the server endpoint that is used by the client code. 
+  - **.env:** This file is a template indicating where a developer can add their own Yelp Fusion API key for development. It is ignored by git  - you should not push your private API key to our public repo!
   - **.eslintrc.json:** This file configures the Eslint linter to enforce the [Airbnb JavaScript Style Guide]((https://github.com/airbnb/javascript))
-  - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the server is deployed without manual installation scripts. 
+  - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the website is deployed without manual installation scripts. The commands you can use to start, test, and build the application from the CLI are defined within this file. 
   - **yarn.lock:** This file is auto-generated as dependencies are added and should not be edited.
 
 &nbsp; 
@@ -31,8 +31,8 @@ This section will walk through two options for interacting with the server endpo
 
 &nbsp; 
 
-### Option 1: API Call
-This option is best for those wanting to understand data returned by the server without setting up a local development environment. You will want to use the second option if you'd like to contribute to the code base. To use this option, make an API call to the endpoint on Heroku located at <hidden-mesa-04199.herokuapp.com>. The parameters for this API Call are:
+### Option 1: API Call to Deployed Server
+This option is best for those wanting to understand data returned by the server without setting up a local development environment. You will want to use the second option if you'd like to contribute to the code base. To use this option, make a GET request to the endpoint on Heroku,  <hidden-mesa-04199.herokuapp.com>. The parameters for this API Call are:
 
 &nbsp;  
 
@@ -51,14 +51,14 @@ For this option, we recommend using Postman to make and explore the data returne
 &nbsp; 
 
 ### Option 2: Local Development
-If you would like to spin up the server locally, you can follow the steps below. This is the best option for developers interested in contributing to the code base, or for those that would like to explore the code in-depth.
+If you would like to spin up the server locally, you can follow the steps below. This is the best option for developers interested in contributing to the code base or for those that would like to explore the code in-depth.
 
 &nbsp;
 
 #### Step 1: Heroku CLI: 
 To access the server locally, you will need to install the Heroku Command Line Interface (CLI). 
 - To install on Mac, use the command `brew tap heroku/brew && brew install heroku`. 
-- To install on Windows, visit the [Heroku CLI Page](https://devcenter.heroku.com/articles/heroku-cli), select the appropriate installer for your machine and follow the installation prompts. 
+- To install on Windows, visit the [Heroku CLI Page](https://devcenter.heroku.com/articles/heroku-cli), select the appropriate installer for your machine, and follow the installation prompts. 
 
 &nbsp;
 
@@ -74,16 +74,16 @@ You will also need to obtain a Yelp Fusion API key to develop locally.
 
 #### Step 3: Local Development
 1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
-1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
-1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
-1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
-1. **View Local Changes:** To view your local changes, you can run `heroku local` to start a local development server. This job will start a server at `localhost:5000` which you can test using Postman, CURL, or Chrome Developer Tools.
-1. **Pull Requests:** To create a pull request for your branch, navigate to the repository at <https://github.com/luuuk/screwthereview-server> and visit the pull request tab. The pull request must have a descriptive title, detail changes to the code and include tests for the changes. The pull request will be reviewed by a repository maintainer. 
+2. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command-line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
+3. **Check out a New Branch:** You will need to check out a new branch by using the command `git checkout -b <branch-name>`. On this branch, you can edit, commit and push changes to the server code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch.
+4. **Airbnb Style Guide:** This repository adheres to the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
+5. **View Local Changes:** To view your local changes, you can run `heroku local` to start a local development server. This job will start a server at `localhost:5000` which you can test using Postman, CURL via CLI, or your browser console.
+6. **Pull Requests:** To create a pull request for your branch, navigate to the repository at <https://github.com/luuuk/screwthereview-server> and visit the pull request tab. The pull request must have a descriptive title, detailed changes to the code, and include tests for the changes. The pull request will be reviewed by a repository maintainer. 
 
 &nbsp; 
 
 ## Testing the Software
-Yarn offers the ability to run Jest via the yarn command line interface. The most common commands to run tests are listed below:  
+Yarn offers the ability to run Jest via the yarn command-line interface. The most common commands to run tests are listed below:  
 - Run All Tests: `yarn test`
 - Run Specific Test: `yarn test __tests__/my-test.js`
 
@@ -103,7 +103,7 @@ For a full list of options and their descriptions, visit <https://jestjs.io/docs
 
 ## Adding Tests
 Adding tests with the Jest Testing Framework is a very simple process. The `__tests__` folder is where all tests are located and `yarn test` is configured to run all files in this folder. 
-- To add a new class for testing, navigate to the `__tests__` folder and create a new `.js` file with the name of the component you will be adding tests for.
+- To add a new class for testing, navigate to the `__tests__` folder and create a test file ending in `.test.js` with the name of the component you will be adding tests for.
 - To add tests for an existing component, navigate to the `__tests__` folder and open the file for the component you would like to add tests for. You should follow the existing style in the file as you add new tests.
 
 &nbsp; 
@@ -113,6 +113,7 @@ For more information on how to write tests with Jest, you can visit their docume
 &nbsp; 
 
 ## Building a Release
+When a pull request into main is approved by a repository manager, Github Actions will run to test and auto-deploy the server to Heroku. You cannot manually kick off this process - it requires manager approval of the PR and is completely automated.
 
 &nbsp; 
 
