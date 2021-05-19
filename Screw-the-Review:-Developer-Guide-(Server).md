@@ -118,7 +118,14 @@ When a pull request into main is approved by a repository manager, Github Action
 &nbsp; 
 
 ## Issues & Pull Requests
-If you encounter a bug, you may create a [GitHub Issue](https://github.com/luuuk/screwthereview-server/issues) to report the bug. Your issue should include a descriptive title, the exact steps you took to encounter the bug, what operating system and browser you are using, and any applicable screenshots of the bug. 
+If you encounter a bug, you may create a [GitHub Issue](https://github.com/luuuk/screwthereview-server/issues) to report the bug. Your issue should include the following:
+- **Describe the Bug:** Please provide a clear and concise description of the bug you encountered.
+- **Reproduce the Bug:** What steps should be taken to reproduce the bug? ("Go to...", "Click on...", etc.)
+- **Expected Behavior:** Please provide a clear and concise description of what behavior you expected.
+- **Screenshots:** Please add any screenshots of the bug you encountered.
+- **Desktop:** Include the OS, browser and version.
+- **Smartphone:** Include the device, OS, browser and version.
+- **Additional Context:** Any other additional context for the bug?
 
 &nbsp; 
 
