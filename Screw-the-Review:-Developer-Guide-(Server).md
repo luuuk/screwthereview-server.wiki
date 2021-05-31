@@ -50,6 +50,7 @@ price | int (1 - 4) | Optional
 For this option, we recommend using Postman to make and explore the data returned by the API call. For more information on using Postman, please visit <https://www.postman.com/>.
 
 An example call using the curl command would be: 
+
 `curl --location --request GET 'localhost:5000/' \
 --header 'location: seattle'`
 
