@@ -12,6 +12,7 @@ To obtain the source code for this repository:
 1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create an account. You will want to save your username and password as these will be needed later in cloning a repository. 
 1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/luuuk/screwthereview-server.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding.
 
+
 &nbsp; 
 
 ## Repository Structure
@@ -73,6 +74,7 @@ You will also need to obtain a Yelp Fusion API key to develop locally.
 &nbsp; 
 
 #### Step 3: Local Development
+1. **Install Git for GitBash:** To eliminate issues with OS dependent commands, we recommend using GitBash to follow this guide. You can follow the instructions to download Git at <https://git-scm.com/downloads>, which will install the GitBash terminal. 
 1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
 2. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command-line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
 3. **Check out a New Branch:** You will need to check out a new branch by using the command `git checkout -b <branch-name>`. On this branch, you can edit, commit and push changes to the server code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch.
